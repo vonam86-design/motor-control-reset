@@ -1,0 +1,16 @@
+# Vivado Ignore Rules
+*.jou
+*.log
+*.lpr
+*.html
+*.xml
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+# 甚至可以忽略 bit 流文件，除非你特意想保存
+*.bit
+*.bin
